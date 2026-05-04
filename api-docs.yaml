@@ -1,0 +1,29 @@
+openapi: 3.0.0
+info:
+  title: Ecommerce API
+  version: 1.0.0
+
+servers:
+  - url: http://localhost:3000
+
+paths:
+  /products:
+    get:
+      summary: Get all products
+      responses:
+        '200':
+          description: Success
+
+    post:
+      summary: Create product
+      responses:
+        '201':
+          description: Created
+
+  /orders:
+    get:
+      summary: Get all orders
+      responses:
+        '200':
+          description: Success
+

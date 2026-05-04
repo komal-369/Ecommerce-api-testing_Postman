@@ -1,0 +1,98 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "email": "john@test.com"
+    },
+    {
+      "name": "KP",
+      "email": "kp@123",
+      "id": "gd00zgKYlGU"
+    },
+    {
+      "name": "KP",
+      "email": "kp@123",
+      "id": "bfWnAMW_cLE"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Shirt",
+      "price": 500
+    },
+    {
+      "id": "2",
+      "name": "Shoes",
+      "price": 1200
+    },
+    {
+      "id": "vQrYqYIUtTw",
+      "name": "Laptop",
+      "price": 50000
+    },
+    {
+      "id": "2O_XICL-ZWI",
+      "name": "Laptop",
+      "price": 50000
+    },
+    {
+      "name": "Mobile",
+      "price": 60000,
+      "id": "YRDLz-F4bWU"
+    },
+    {
+      "id": "oY769MBYAtE",
+      "name": "Laptop",
+      "price": 50000
+    },
+    {
+      "id": "THoMn2DixDk",
+      "name": "Laptop",
+      "price": 50000
+    },
+    {
+      "id": "EYpgbLFbqLM",
+      "name": "Laptop",
+      "price": 50000
+    },
+    {
+      "id": "k_HwwhjNfR4",
+      "name": "Laptop",
+      "price": 50000
+    },
+    {
+      "name": "Mobile",
+      "price": 60000,
+      "id": "dKMIAaAE9wA"
+    },
+    {
+      "id": "JZDottB8Eg8"
+    },
+    {
+      "id": "Q5mLtmDBHlI"
+    }
+  ],
+  "orders": [
+    {
+      "userId": 1,
+      "productId": 1,
+      "quantity": 2,
+      "id": "DeaxHgqS_bs"
+    },
+    {
+      "userId": 1,
+      "productId": 1,
+      "quantity": 2,
+      "id": "K_0UTMBf8mU"
+    },
+    {
+      "userId": 1,
+      "productId": 1,
+      "quantity": 2,
+      "id": "a3xKmWsg9-c"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
